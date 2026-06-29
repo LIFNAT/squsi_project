@@ -41,12 +41,7 @@ export default function Sidebar() {
         >
           ความต้องการโดยไม่ใช้ฟังก์ชัน
         </Link>
-        <Link
-          href="#system-architecture "
-          className="block text-[#1d1d1f] hover:text-blue-600 font-medium transition-colors"
-        >
-            System Architecture 
-        </Link>
+        
       </nav>
     </aside>
   );
